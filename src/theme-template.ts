@@ -134,10 +134,10 @@ export function getTheme(colors: ThemeColors) {
       // Editor colors
       'editor.background': colors.backgroundSubtle,
       'editor.foreground': colors.lightWhite,
-      'editorLineNumber.foreground': colors.lightDark,
-      'editorLineNumber.activeForeground': colors.yellow,
+      'editorLineNumber.foreground': `${colors.lightDark}CC`,
+      'editorLineNumber.activeForeground': colors.lightWhite,
       'editorCursor.foreground': colors.yellow,
-      'editor.selectionBackground': `${colors.purple}28`,
+      'editor.selectionBackground': `${colors.orange}28`,
       'editor.inactiveSelectionBackground': `${colors.purple}20`,
       'editor.selectionHighlightBackground': `${colors.yellow}15`,
       'editor.selectionHighlightBorder': `${colors.yellow}66`,
