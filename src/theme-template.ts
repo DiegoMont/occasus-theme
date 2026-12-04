@@ -30,7 +30,7 @@ export function getTheme(colors: ThemeColors) {
 
       // Modern UI colors
       'surface.background': colors.background,
-      'surface.foreground': colors.beige,
+      'surface.foreground': colors.lightDark,
       'modernTab.activeBackground': colors.background,
       'modernTab.activeForeground': primaryColor,
       'modernTab.hoverBackground': colors.background,
@@ -105,7 +105,6 @@ export function getTheme(colors: ThemeColors) {
       'activityBar.background': colors.background,
       'activityBar.inactiveForeground': `${secondaryColor}80`,
       'activityBar.activeBorder': highlightColor,
-      'activityBar.border': `${colors.darkPurple}80`,
       'activityBarBadge.background': highlightColor,
       'activityBarBadge.foreground': colors.background,
 
@@ -170,15 +169,15 @@ export function getTheme(colors: ThemeColors) {
       'editorInfo.foreground': infoColor,
       'editorHint.foreground': colors.beige,
       'editorGutter.background': colors.backgroundSubtle,
-      'editorGutter.addedBackground': colors.orange,
+      'editorGutter.addedBackground': colors.green,
       'editorGutter.modifiedBackground': colors.purple,
-      'editorGutter.deletedBackground': colors.pink,
+      'editorGutter.deletedBackground': colors.burgundy,
 
       // Diff editor colors
-      'diffEditor.insertedTextBackground': `${colors.yellow}20`,
-      'diffEditor.removedTextBackground': `${colors.pink}20`,
-      'diffEditor.insertedLineBackground': `${colors.yellow}10`,
-      'diffEditor.removedLineBackground': `${colors.pink}10`,
+      'diffEditor.insertedTextBackground': `${colors.green}43`,
+      'diffEditor.removedTextBackground': `${colors.burgundy}43`,
+      'diffEditor.insertedLineBackground': `${colors.green}33`,
+      'diffEditor.removedLineBackground': `${colors.burgundy}33`,
 
       // Editor widget colors
       'editorWidget.background': colors.backgroundMuted,
@@ -206,7 +205,6 @@ export function getTheme(colors: ThemeColors) {
 
       // Panel colors
       'panel.background': colors.background,
-      'panel.border': `${highlightColor}33`,
       'panelTitle.activeForeground': highlightColor,
       'panelTitle.activeBorder': highlightColor,
       'panelTitle.inactiveForeground': colors.lightDark,
@@ -229,7 +227,6 @@ export function getTheme(colors: ThemeColors) {
       'titleBar.activeForeground': colors.lightWhite,
       'titleBar.inactiveBackground': colors.background,
       'titleBar.inactiveForeground': colors.lightDark,
-      'titleBar.border': `${colors.darkPurple}80`,
 
       // Menu Bar colors
       'menu.background': colors.backgroundMuted,
