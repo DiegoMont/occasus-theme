@@ -35,6 +35,7 @@ export function getTheme(colors: ThemeColors) {
       'modernTab.activeForeground': primaryColor,
       'modernTab.hoverBackground': colors.background,
       'modernTab.hoverForeground': secondaryColor,
+      'modernEditorTab.activeBackground': colors.backgroundSubtle,
 
       // Text colors
       'textLink.foreground': colors.pink,
@@ -121,16 +122,6 @@ export function getTheme(colors: ThemeColors) {
 
       // Editor Groups & Tabs
       'editorGroupHeader.tabsBackground': colors.background,
-      'editorGroupHeader.tabsBorder': `${colors.darkPurple}80`,
-      'editorGroup.border': `${colors.darkPurple}A0`,
-      'tab.unfocusedActiveBackground': colors.backgroundSubtle,
-      'tab.selectedBackground': colors.backgroundSubtle,
-      'tab.activeBorder': colors.backgroundSubtle,
-      'tab.activeBorderTop': colors.yellow,
-      'tab.inactiveForeground': colors.lightDark,
-      'tab.border': `${colors.darkPurple}80`,
-      'tab.unfocusedActiveBorderTop': `${colors.burgundy}B0`,
-      'tab.unfocusedActiveForeground': colors.beige,
 
       // Editor colors
       'editor.background': colors.backgroundSubtle,
@@ -151,8 +142,8 @@ export function getTheme(colors: ThemeColors) {
       'editor.lineHighlightBorder': `${colors.background}00`,
       'editorLink.activeForeground': colors.yellow,
       'editorWhitespace.foreground': editorSoftForeground,
-      'editorIndentGuide.background': editorSoftForeground,
-      'editorIndentGuide.activeBackground': `${colors.orange}CC`,
+      'editorIndentGuide.background1': editorSoftForeground,
+      'editorIndentGuide.activeBackground1': `${colors.orange}CC`,
       'editorInlayHint.foreground': colors.lightDark,
       'editorInlayHint.background': colors.backgroundMuted,
       'editorCodeLens.foreground': colors.lightDark,
