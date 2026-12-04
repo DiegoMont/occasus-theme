@@ -1,4 +1,3 @@
-import { info } from 'node:console';
 import type {ThemeColors} from './theme-colors';
 
 export function getTheme(colors: ThemeColors) {
@@ -8,7 +7,10 @@ export function getTheme(colors: ThemeColors) {
 
   const errorColor = colors.burgundy;
   const warningColor = colors.yellow;
-  const infoColor = colors.purple
+  const infoColor = colors.purple;
+
+  const editorForeground = `${colors.lightWhite}cc`;
+  const editorSoftForeground = `${colors.lightDark}80`;
 
   return {
     name: colors.name,
@@ -134,32 +136,28 @@ export function getTheme(colors: ThemeColors) {
       // Editor colors
       'editor.background': colors.backgroundSubtle,
       'editor.foreground': colors.lightWhite,
-      'editorLineNumber.foreground': `${colors.lightDark}CC`,
-      'editorLineNumber.activeForeground': colors.lightWhite,
+      'editorLineNumber.foreground': editorSoftForeground,
+      'editorLineNumber.activeForeground': editorForeground,
       'editorCursor.foreground': colors.yellow,
-      'editor.selectionBackground': `${colors.orange}28`,
-      'editor.inactiveSelectionBackground': `${colors.purple}20`,
-      'editor.selectionHighlightBackground': `${colors.yellow}15`,
-      'editor.selectionHighlightBorder': `${colors.yellow}66`,
-      'editor.wordHighlightBackground': `${colors.purple}20`,
-      'editor.wordHighlightBorder': `${colors.purple}55`,
-      'editor.wordHighlightStrongBackground': `${colors.pink}20`,
-      'editor.wordHighlightStrongBorder': `${colors.pink}66`,
-      'editor.findMatchBackground': `${colors.burgundy}80`,
-      'editor.findMatchBorder': colors.yellow,
-      'editor.findMatchHighlightBackground': `${colors.yellow}20`,
-      'editor.findMatchHighlightBorder': `${colors.yellow}66`,
+      'editor.selectionBackground': `${colors.yellow}33`,
+      'editor.inactiveSelectionBackground': `${colors.darkPurple}33`,
+      'editor.selectionHighlightBackground': `${colors.purple}33`,
+      'editor.wordHighlightBackground': `${colors.orange}40`,
+      'editor.wordHighlightStrongBackground': `${colors.burgundy}40`,
+      'editor.findMatchBackground': `${colors.purple}80`,
+      'editor.findMatchBorder': colors.purple,
+      'editor.findMatchHighlightBackground': `${colors.pink}33`,
+      'editor.findMatchHighlightBorder': `${colors.pink}66`,
       'editor.lineHighlightBackground': colors.backgroundMuted,
       'editor.lineHighlightBorder': `${colors.background}00`,
       'editorLink.activeForeground': colors.yellow,
-      'editorWhitespace.foreground': `${colors.darkPurple}A0`,
-      'editorIndentGuide.background1': `${colors.darkPurple}70`,
-      'editorIndentGuide.activeBackground1': colors.lightDark,
+      'editorWhitespace.foreground': editorSoftForeground,
+      'editorIndentGuide.background': editorSoftForeground,
+      'editorIndentGuide.activeBackground': `${colors.orange}CC`,
       'editorInlayHint.foreground': colors.lightDark,
       'editorInlayHint.background': colors.backgroundMuted,
-      'editorRuler.foreground': `${colors.darkPurple}70`,
       'editorCodeLens.foreground': colors.lightDark,
-      'editorBracketMatch.background': `${colors.purple}28`,
+      'editorBracketMatch.background': `${colors.purple}19`,
       'editorBracketMatch.border': colors.purple,
       'editorBracketHighlight.foreground1': colors.purple,
       'editorBracketHighlight.foreground2': colors.pink,
@@ -167,7 +165,6 @@ export function getTheme(colors: ThemeColors) {
       'editorBracketHighlight.foreground4': colors.orange,
       'editorBracketHighlight.foreground5': colors.beige,
       'editorBracketHighlight.foreground6': colors.lightWhite,
-      'editorBracketHighlight.unexpectedBracket.foreground': colors.pink,
       'editorError.foreground': errorColor,
       'editorWarning.foreground': warningColor,
       'editorInfo.foreground': infoColor,
