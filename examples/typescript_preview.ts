@@ -1,3 +1,4 @@
+// This is a new comment
 class _Node<T> {
   next: _Node<T>|null = null;
 
@@ -41,7 +42,9 @@ class LinkedList<T> {
     return current.value;
   }
 }
-
+// Comment
+// Comment
+// Comment
 const linkedList = new LinkedList<string>();
 linkedList.append('do');
 linkedList.append('re');
