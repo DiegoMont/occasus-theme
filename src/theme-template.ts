@@ -35,15 +35,18 @@ export function getTheme(colors: ThemeColors) {
       'modernTab.activeForeground': primaryColor,
       'modernTab.hoverBackground': colors.background,
       'modernTab.hoverForeground': secondaryColor,
+      'modernEditorTab.activeBackground': colors.backgroundSubtle,
 
       // Text colors
-      'textLink.foreground': colors.pink,
-      'textLink.activeForeground': colors.yellow,
       'textBlockQuote.background': colors.backgroundMuted,
-      'textBlockQuote.border': colors.burgundy,
+      'textBlockQuote.border': secondaryColor,
       'textCodeBlock.background': colors.background,
-      'textPreformat.foreground': colors.yellow,
-      'textSeparator.foreground': `${colors.darkPurple}A0`,
+      'textLink.activeForeground': colors.yellow,
+      'textLink.foreground': colors.pink,
+      'textPreformat.foreground': colors.beige,
+      'textPreformat.background': colors.backgroundMuted,
+      'textPreformat.border': highlightColor,
+      'textSeparator.foreground': highlightColor,
 
       // Button control
       'button.background': `${primaryColor}CC`,
@@ -121,16 +124,6 @@ export function getTheme(colors: ThemeColors) {
 
       // Editor Groups & Tabs
       'editorGroupHeader.tabsBackground': colors.background,
-      'editorGroupHeader.tabsBorder': `${colors.darkPurple}80`,
-      'editorGroup.border': `${colors.darkPurple}A0`,
-      'tab.unfocusedActiveBackground': colors.backgroundSubtle,
-      'tab.selectedBackground': colors.backgroundSubtle,
-      'tab.activeBorder': colors.backgroundSubtle,
-      'tab.activeBorderTop': colors.yellow,
-      'tab.inactiveForeground': colors.lightDark,
-      'tab.border': `${colors.darkPurple}80`,
-      'tab.unfocusedActiveBorderTop': `${colors.burgundy}B0`,
-      'tab.unfocusedActiveForeground': colors.beige,
 
       // Editor colors
       'editor.background': colors.backgroundSubtle,
@@ -151,8 +144,8 @@ export function getTheme(colors: ThemeColors) {
       'editor.lineHighlightBorder': `${colors.background}00`,
       'editorLink.activeForeground': colors.yellow,
       'editorWhitespace.foreground': editorSoftForeground,
-      'editorIndentGuide.background': editorSoftForeground,
-      'editorIndentGuide.activeBackground': `${colors.orange}CC`,
+      'editorIndentGuide.background1': editorSoftForeground,
+      'editorIndentGuide.activeBackground1': `${colors.orange}CC`,
       'editorInlayHint.foreground': colors.lightDark,
       'editorInlayHint.background': colors.backgroundMuted,
       'editorCodeLens.foreground': colors.lightDark,
@@ -182,16 +175,16 @@ export function getTheme(colors: ThemeColors) {
       // Editor widget colors
       'editorWidget.background': colors.backgroundMuted,
       'editorWidget.foreground': colors.lightWhite,
-      'editorWidget.border': `${colors.lightWhite}38`,
-      'editorSuggestWidget.background': colors.backgroundMuted,
+      'editorWidget.border': `${colors.lightDark}38`,
+      'editorSuggestWidget.background': colors.background,
+      'editorSuggestWidget.border': colors.background,
       'editorSuggestWidget.foreground': colors.lightWhite,
-      'editorSuggestWidget.border': `${colors.lightWhite}38`,
-      'editorSuggestWidget.selectedBackground': colors.burgundy,
-      'editorSuggestWidget.selectedForeground': colors.background,
-      'editorSuggestWidget.highlightForeground': colors.orange,
-      'editorHoverWidget.background': colors.backgroundMuted,
-      'editorHoverWidget.foreground': colors.lightWhite,
-      'editorHoverWidget.border': `${colors.lightWhite}38`,
+      'editorSuggestWidget.selectedBackground': colors.backgroundMuted,
+      'editorSuggestWidget.focusHighlightForeground': colors.burgundy,
+      'editorSuggestWidget.highlightForeground': colors.burgundy,
+      'editorHoverWidget.background': colors.background,
+      'editorHoverWidget.foreground': colors.lightDark,
+      'editorHoverWidget.border': `${colors.lightDark}38`,
 
       // Peek view colors
       'peekView.border': colors.burgundy,
@@ -205,8 +198,6 @@ export function getTheme(colors: ThemeColors) {
 
       // Panel colors
       'panel.background': colors.background,
-      'panelTitle.activeForeground': highlightColor,
-      'panelTitle.activeBorder': highlightColor,
       'panelTitle.inactiveForeground': colors.lightDark,
 
       // Status Bar colors
@@ -229,12 +220,6 @@ export function getTheme(colors: ThemeColors) {
       'titleBar.inactiveForeground': colors.lightDark,
 
       // Menu Bar colors
-      'menu.background': colors.backgroundMuted,
-      'menu.foreground': colors.lightWhite,
-      'menu.selectionBackground': colors.burgundy,
-      'menu.selectionForeground': colors.background,
-      'menu.border': `${colors.darkPurple}A0`,
-      'menu.separatorBackground': `${colors.darkPurple}A0`,
 
       // Command Center colors
       'commandCenter.background': colors.backgroundMuted,
