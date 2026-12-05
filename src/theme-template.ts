@@ -196,8 +196,6 @@ export function getTheme(colors: ThemeColors) {
 
       // Panel colors
       'panel.background': colors.background,
-      'panelTitle.activeForeground': highlightColor,
-      'panelTitle.activeBorder': highlightColor,
       'panelTitle.inactiveForeground': colors.lightDark,
 
       // Status Bar colors
