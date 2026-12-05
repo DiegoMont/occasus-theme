@@ -12,7 +12,10 @@ class LinkedList:
     def is_empty(self) -> bool:
         return self._start is None
 
-    def append(self, value) -> None:
+    def append(
+            self,
+            value
+    ) -> None:
         node = Node(value)
         if self._end is None:
             self._start = node
