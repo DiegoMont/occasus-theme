@@ -38,13 +38,15 @@ export function getTheme(colors: ThemeColors) {
       'modernEditorTab.activeBackground': colors.backgroundSubtle,
 
       // Text colors
-      'textLink.foreground': colors.pink,
-      'textLink.activeForeground': colors.yellow,
       'textBlockQuote.background': colors.backgroundMuted,
-      'textBlockQuote.border': colors.burgundy,
+      'textBlockQuote.border': secondaryColor,
       'textCodeBlock.background': colors.background,
-      'textPreformat.foreground': colors.yellow,
-      'textSeparator.foreground': `${colors.darkPurple}A0`,
+      'textLink.activeForeground': colors.yellow,
+      'textLink.foreground': colors.pink,
+      'textPreformat.foreground': colors.beige,
+      'textPreformat.background': colors.backgroundMuted,
+      'textPreformat.border': highlightColor,
+      'textSeparator.foreground': highlightColor,
 
       // Button control
       'button.background': `${primaryColor}CC`,
