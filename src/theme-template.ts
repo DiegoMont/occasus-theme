@@ -220,12 +220,6 @@ export function getTheme(colors: ThemeColors) {
       'titleBar.inactiveForeground': colors.lightDark,
 
       // Menu Bar colors
-      'menu.background': colors.backgroundMuted,
-      'menu.foreground': colors.lightWhite,
-      'menu.selectionBackground': colors.burgundy,
-      'menu.selectionForeground': colors.background,
-      'menu.border': `${colors.darkPurple}A0`,
-      'menu.separatorBackground': `${colors.darkPurple}A0`,
 
       // Command Center colors
       'commandCenter.background': colors.backgroundMuted,
