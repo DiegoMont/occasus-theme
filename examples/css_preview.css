@@ -1,0 +1,27 @@
+:root {
+    --wood: #211d1b;
+    --violet: #c792ff;
+    --pink: #ff70b5;
+    --gold: #ffd76d;
+}
+
+/* A vivid finish, a warm foundation. */
+.guitar-card {
+    color: var(--gold);
+    background: var(--wood);
+    border: 1px solid var(--violet);
+    border-radius: 16px;
+    padding: 2rem;
+}
+
+.guitar-card > h1 em {
+    color: var(--pink);
+    font-style: italic;
+}
+
+@media (min-width: 48rem) {
+    .guitar-card {
+        max-width: 640px;
+        margin: 4rem auto;
+    }
+}
