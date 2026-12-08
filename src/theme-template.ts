@@ -367,6 +367,26 @@ export function getTheme(colors: ThemeColors) {
         scope: ['entity.other.attribute-name'],
         settings: {foreground: colors.pink}
       },
+      {
+        name: 'Deletions and invalid syntax',
+        scope: ['invalid'],
+        settings: {foreground: colors.burgundy}
+      },
+      {
+        name: 'Keywords',
+        scope: ['keyword'],
+        settings: {foreground: colors.purple, fontStyle: 'italic'}
+      },
+      {
+        name: 'Operators',
+        scope: ['keyword.operator'],
+        settings: {foreground: colors.beige}
+      },
+      {
+        name: 'CSS units',
+        scope: ['keyword.other.unit'],
+        settings: {foreground: colors.orange}
+      },
     ]
     /*semanticHighlighting: true,
     semanticTokenColors: {
