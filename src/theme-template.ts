@@ -326,7 +326,49 @@ export function getTheme(colors: ThemeColors) {
       'debugIcon.breakpointForeground': colors.pink,
       'debugIcon.startForeground': colors.yellow,
     },
-    semanticHighlighting: true,
+    tokenColors: [
+      {
+        name: 'Comment',
+        scope: ['comment'],
+        settings: {foreground: editorSoftForeground}
+      },
+      {
+        name: 'Escapes',
+        scope: ['constant.character.escape'],
+        settings: {foreground: colors.pink}
+      },
+      {
+        name: 'Numbers and constants',
+        scope: ['constant.numeric', 'constant.language', 'constant.other'],
+        settings: {foreground: colors.orange}
+      },
+      {
+        name: 'CSS values',
+        scope: ['constant.other.color'],
+        settings: {foreground: colors.yellow}
+      },
+      {
+        name: 'Types and classes',
+        scope: ['entity.name.type', 'entity.name.class', 'entity.other.inherited-class'],
+        settings: {foreground: colors.orange}
+      },
+      {
+        name: 'Functions and methods',
+        scope: ['entity.name.function'],
+        settings: {foreground: colors.pink}
+      },
+      {
+        name: 'Markup tags',
+        scope: ['entity.name.tag'],
+        settings: {foreground: colors.purple}
+      },
+      {
+        name: 'HTML attributes',
+        scope: ['entity.other.attribute-name'],
+        settings: {foreground: colors.pink}
+      },
+    ]
+    /*semanticHighlighting: true,
     semanticTokenColors: {
       // namespace: { foreground: colors.color0, italic: false },
       class: { foreground: colors.orange, italic: false },
@@ -347,12 +389,12 @@ export function getTheme(colors: ThemeColors) {
       method: { foreground: colors.pink, italic: false },
       // macro: { foreground: colors.color0, italic: false },
       // label: { foreground: colors.color0, italic: false },
-      comment: { foreground: colors.lightDark, italic: false },
+      comment: { foreground: editorSoftForeground, italic: false },
       string: { foreground: colors.yellow, italic: false },
       keyword: { foreground: colors.purple, italic: false },
       number: { foreground: colors.orange, italic: false },
       // operator: { foreground: colors.color0, italic: false },
       // modifier: { foreground: colors.color0, italic: false },
-    },
+    },*/
   };
 }
