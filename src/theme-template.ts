@@ -339,7 +339,7 @@ export function getTheme(colors: ThemeColors) {
       },
       {
         name: 'Numbers and constants',
-        scope: ['constant.numeric', 'constant.language', 'constant.other', 'support.constant'],
+        scope: ['constant.numeric', 'constant.language', 'constant.other', 'support.constant', 'variable.other.constant'],
         settings: {foreground: colors.orange}
       },
       {
@@ -354,8 +354,23 @@ export function getTheme(colors: ThemeColors) {
       },
       {
         name: 'Functions and methods',
-        scope: ['entity.name.function', 'support.function'],
+        scope: ['entity.name.function', 'support.function', 'variable.function'],
         settings: {foreground: colors.pink}
+      },
+      {
+        name: 'Variables',
+        scope: ['variable', 'variable.other.readwrite'],
+        settings: {foreground: colors.beige}
+      },
+      {
+        name: 'Parameters and properties',
+        scope: ['support.variable.property', 'variable.parameter', 'variable.other.property', 'variable.object.property'],
+        settings: {foreground: colors.beige}
+      },
+      {
+        name: 'self and this',
+        scope: ['variable.language'],
+        settings: {foreground: colors.purple, fontStyle: 'italic'}
       },
       {
         name: 'Markup tags',
@@ -416,11 +431,6 @@ export function getTheme(colors: ThemeColors) {
         name: 'Markdown links',
         scope: ['markup.underline.link'],
         settings: {foreground: colors.pink, fontStyle: 'underline'}
-      },
-      {
-        name: 'Parameters and properties',
-        scope: ['support.variable.property'],
-        settings: {foreground: colors.beige}
       },
     ]
     /*semanticHighlighting: true,
