@@ -333,6 +333,21 @@ export function getTheme(colors: ThemeColors) {
         settings: {foreground: editorSoftForeground}
       },
       {
+        name: 'Deletions and invalid syntax',
+        scope: ['invalid'],
+        settings: {foreground: colors.burgundy}
+      },
+      {
+        name: 'Keywords',
+        scope: ['keyword', 'storage.type', 'storage.modifier'],
+        settings: {foreground: colors.purple, fontStyle: 'italic'}
+      },
+      {
+        name: 'Operators',
+        scope: ['keyword.operator'],
+        settings: {foreground: colors.beige}
+      },
+      {
         name: 'Escapes',
         scope: ['constant.character.escape'],
         settings: {foreground: colors.pink}
@@ -341,11 +356,6 @@ export function getTheme(colors: ThemeColors) {
         name: 'Numbers and constants',
         scope: ['constant.numeric', 'constant.language', 'constant.other', 'support.constant', 'variable.other.constant'],
         settings: {foreground: colors.orange}
-      },
-      {
-        name: 'CSS values',
-        scope: ['constant.other.color'],
-        settings: {foreground: colors.yellow}
       },
       {
         name: 'Types and classes',
@@ -383,19 +393,9 @@ export function getTheme(colors: ThemeColors) {
         settings: {foreground: colors.pink}
       },
       {
-        name: 'Deletions and invalid syntax',
-        scope: ['invalid'],
-        settings: {foreground: colors.burgundy}
-      },
-      {
-        name: 'Keywords',
-        scope: ['keyword', 'storage.type', 'storage.modifier'],
-        settings: {foreground: colors.purple, fontStyle: 'italic'}
-      },
-      {
-        name: 'Operators',
-        scope: ['keyword.operator'],
-        settings: {foreground: colors.beige}
+        name: 'CSS values',
+        scope: ['constant.other.color'],
+        settings: {foreground: colors.yellow}
       },
       {
         name: 'CSS units',
