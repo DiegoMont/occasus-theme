@@ -349,7 +349,7 @@ export function getTheme(colors: ThemeColors) {
       },
       {
         name: 'Types and classes',
-        scope: ['entity.name.type', 'entity.name.class', 'entity.other.inherited-class'],
+        scope: ['entity.name.type', 'entity.name.class', 'entity.other.inherited-class', 'storage.type.primitive'],
         settings: {foreground: colors.orange}
       },
       {
@@ -374,7 +374,7 @@ export function getTheme(colors: ThemeColors) {
       },
       {
         name: 'Keywords',
-        scope: ['keyword'],
+        scope: ['keyword', 'storage.type', 'storage.modifier'],
         settings: {foreground: colors.purple, fontStyle: 'italic'}
       },
       {
