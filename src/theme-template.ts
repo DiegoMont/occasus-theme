@@ -387,6 +387,36 @@ export function getTheme(colors: ThemeColors) {
         scope: ['keyword.other.unit'],
         settings: {foreground: colors.orange}
       },
+      {
+        name: 'Markdown headings',
+        scope: ['markup.heading'],
+        settings: {foreground: colors.purple, fontStyle: 'bold'}
+      },
+      {
+        name: 'Markdown emphasis',
+        scope: ['markup.bold'],
+        settings: {foreground: colors.pink, fontStyle: 'bold'}
+      },
+      {
+        name: 'Markdown italics',
+        scope: ['markup.italic'],
+        settings: {foreground: colors.beige, fontStyle: 'italic'}
+      },
+      {
+        name: 'Combined Markdown emphasis',
+        scope: ['markup.bold markup.italic', 'markup.italic markup.bold'],
+        settings: {foreground: colors.pink, fontStyle: 'bold italic'}
+      },
+      {
+        name: 'Markdown quotations',
+        scope: ['markup.quote'],
+        settings: {foreground: colors.beige, fontStyle: 'italic'}
+      },
+      {
+        name: 'Markdown links',
+        scope: ['markup.underline.link'],
+        settings: {foreground: colors.pink, fontStyle: 'underline'}
+      },
     ]
     /*semanticHighlighting: true,
     semanticTokenColors: {
