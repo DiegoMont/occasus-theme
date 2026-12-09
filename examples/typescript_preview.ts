@@ -1,53 +1,22 @@
-// This is a new comment
-class _Node<T> {
-  next: _Node<T>|null = null;
-
-  constructor(public readonly value: T) {}
+interface Guitar {
+  readonly name: string;
+  strings: number;
+  finish?: 'violet' | 'sunburst';
+  strum: () => string;
 }
 
-class LinkedList<T> {
-  private start: _Node<T>|null = null;
-  private end: _Node<T>|null = null;
+const REFERENCE_PITCH = 440;
 
-  isEmpty(): boolean {
-    return this.start === null;
+export function tune(guitar: Guitar, frequency = REFERENCE_PITCH): string {
+  // Let the bright colors sing against the sunset.
+  if (frequency <= 0) {
+    throw new RangeError('Frequency must be positive');
   }
 
-  append(value: T): void {
-    const node = new _Node(value);
-    if (this.end === null) {
-      this.start = node;
-    } else {
-      this.end.next = node;
-    }
-    this.end = node;
-  }
-
-  get(index: number): T {
-    if (!Number.isInteger(index) || index < 0) {
-      throw new RangeError('Index must be a non-negative integer');
-    }
-
-    let current = this.start;
-    for (let currentIndex = 0; currentIndex < index; currentIndex++) {
-      if (current === null) {
-        throw new RangeError('Index out of range');
-      }
-      current = current.next;
-    }
-
-    if (current === null) {
-      throw new RangeError('Index out of range');
-    }
-    return current.value;
-  }
+  return `${guitar.name}: ${guitar.strings} strings at ${frequency} Hz`;
 }
-// Comment
-// Comment
-// Comment
-const linkedList = new LinkedList<string>();
-linkedList.append('do');
-linkedList.append('re');
-linkedList.append('mi');
-const secondNote = linkedList.get(1);
-console.log(secondNote);
+
+const guitar: Guitar = {name: 'Rickenbacker', strings: 12, finish: 'sunburst'};
+guitar.finish = 'violet';
+console.log(tune(guitar));
+console.log(guitar.name);

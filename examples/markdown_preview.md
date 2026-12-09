@@ -1,17 +1,20 @@
-# Text colors preview
+# Occasus Theme
 
-> A blockquote to check its background and border.
+> A vivid finish, a warm foundation.
 
-A fenced code block:
+## The palette
 
-```ts
-const message = "Check the code block background";
+**Violet** keywords, *pink* functions, orange types, and golden strings meet a warm wood background.
+
+- Python and TypeScript
+- HTML and CSS
+- Markdown, too
+
+Try the [VS Code theme guide](https://code.visualstudio.com/api/extension-guides/color-theme).
+Inline code such as `guitar.tune(440)` keeps its golden glow.
+
+```python
+# Let the bright colors sing.
+name = "Les Paul"
+print(f"Hello, {name}!")
 ```
-
-Inline `const count = 3;` text checks the preformatted text colors.
-
-Text separator color:
-
----
-
-Text after the separator.
