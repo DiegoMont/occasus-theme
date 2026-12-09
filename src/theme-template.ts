@@ -339,7 +339,7 @@ export function getTheme(colors: ThemeColors) {
       },
       {
         name: 'Numbers and constants',
-        scope: ['constant.numeric', 'constant.language', 'constant.other'],
+        scope: ['constant.numeric', 'constant.language', 'constant.other', 'support.constant'],
         settings: {foreground: colors.orange}
       },
       {
@@ -349,12 +349,12 @@ export function getTheme(colors: ThemeColors) {
       },
       {
         name: 'Types and classes',
-        scope: ['entity.name.type', 'entity.name.class', 'entity.other.inherited-class', 'storage.type.primitive'],
+        scope: ['entity.name.type', 'entity.name.class', 'entity.other.inherited-class', 'storage.type.primitive', 'support.type', 'support.class'],
         settings: {foreground: colors.orange}
       },
       {
         name: 'Functions and methods',
-        scope: ['entity.name.function'],
+        scope: ['entity.name.function', 'support.function'],
         settings: {foreground: colors.pink}
       },
       {
@@ -416,6 +416,11 @@ export function getTheme(colors: ThemeColors) {
         name: 'Markdown links',
         scope: ['markup.underline.link'],
         settings: {foreground: colors.pink, fontStyle: 'underline'}
+      },
+      {
+        name: 'Parameters and properties',
+        scope: ['support.variable.property'],
+        settings: {foreground: colors.beige}
       },
     ]
     /*semanticHighlighting: true,
