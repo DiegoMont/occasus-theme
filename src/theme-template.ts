@@ -348,6 +348,11 @@ export function getTheme(colors: ThemeColors) {
         settings: {foreground: colors.beige}
       },
       {
+        name: 'Strings',
+        scope: ['string'],
+        settings: {foreground: colors.yellow}
+      },
+      {
         name: 'Escapes',
         scope: ['constant.character.escape'],
         settings: {foreground: colors.pink}
@@ -381,6 +386,11 @@ export function getTheme(colors: ThemeColors) {
         name: 'self and this',
         scope: ['variable.language'],
         settings: {foreground: colors.purple, fontStyle: 'italic'}
+      },
+      {
+        name: 'Regular expressions',
+        scope: ['string.regexp'],
+        settings: {foreground: colors.yellow}
       },
       {
         name: 'Markup tags',
