@@ -6,6 +6,7 @@ interface Guitar {
 }
 
 const REFERENCE_PITCH = 440;
+const ROSETTE_CIRCUMFERENCE_CM = 2 * Math.PI * 4.25;
 
 export function tune(guitar: Guitar, frequency = REFERENCE_PITCH): string {
   // Let the bright colors sing against the sunset.
@@ -16,7 +17,16 @@ export function tune(guitar: Guitar, frequency = REFERENCE_PITCH): string {
   return `${guitar.name}: ${guitar.strings} strings at ${frequency} Hz`;
 }
 
+class Amplifier {
+  playGuitar(guitar: Guitar): string {
+    return `${guitar.name} through the amp`;
+  }
+}
+
 const guitar: Guitar = {name: 'Rickenbacker', strings: 12, finish: 'sunburst'};
+const amplifier = new Amplifier();
 guitar.finish = 'violet';
 console.log(tune(guitar));
+console.log(amplifier.playGuitar(guitar));
 console.log(guitar.name);
+console.log(`Guitar rosette circumference: ${ROSETTE_CIRCUMFERENCE_CM} cm`);

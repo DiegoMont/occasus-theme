@@ -1,6 +1,7 @@
 """A vivid finish, a warm foundation."""
 
 import dataclasses
+from enum import Enum
 
 
 @dataclasses.dataclass(frozen=True)
@@ -15,5 +16,13 @@ class Guitar:
         return f"{self.name}: {self.strings} strings at {frequency:.1f} Hz"
 
 
+class AmpTone(Enum):
+    CLEAN = "clean"
+    OVERDRIVE = "overdrive"
+    FUZZ = "fuzz"
+
+
 guitar = Guitar("Strat")
 print(guitar.tune())
+favorite_tone = AmpTone.OVERDRIVE
+print(f"{guitar.name} through {favorite_tone.value}")
