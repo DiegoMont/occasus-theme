@@ -519,14 +519,50 @@ export function getTheme(colors: ThemeColors) {
         settings: {foreground: colors.pink, fontStyle: ''}
       },
       {
+        name: 'CSS properties',
+        scope: [
+          'support.type.property-name',
+          'support.type.vendored.property-name',
+          'variable.css',
+        ],
+        settings: {foreground: colors.pink, fontStyle: ''}
+      },
+      {
+        name: 'CSS selectors',
+        scope: ['entity.other.attribute-name.class.css', 'entity.name.tag.css'],
+        settings: {foreground: colors.purple, fontStyle: ''}
+      },
+      {
+        name: 'CSS ID selectors',
+        scope: ['entity.other.attribute-name.id.css'],
+        settings: {foreground: colors.burgundy, fontStyle: ''}
+      },
+      {
+        name: 'CSS pseudo selectors',
+        scope: [
+          'entity.other.attribute-name.pseudo-class.css',
+          'entity.other.attribute-name.pseudo-element.css',
+        ],
+        settings: {foreground: colors.darkPurple, fontStyle: ''}
+      },
+      {
+        name: 'CSS at-rules',
+        scope: ['keyword.control.at-rule'],
+        settings: {foreground: colors.purple, fontStyle: 'italic'}
+      },
+      {
         name: 'CSS values',
-        scope: ['constant.other.color'],
+        scope: [
+          'constant.other.color',
+          'support.constant.property-value',
+          'support.constant.color',
+        ],
         settings: {foreground: colors.yellow, fontStyle: ''}
       },
       {
         name: 'CSS units',
         scope: ['keyword.other.unit'],
-        settings: {foreground: colors.orange}
+        settings: {foreground: colors.orange, fontStyle: ''}
       },
       {
         name: 'Markdown headings',
