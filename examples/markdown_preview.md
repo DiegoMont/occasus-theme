@@ -9,6 +9,7 @@
 - Python and TypeScript
 - HTML and CSS
 - Markdown, too
+- ~~Worn strings~~ Fresh strings before the encore
 
 Try the [VS Code theme guide](https://code.visualstudio.com/api/extension-guides/color-theme).
 Inline code such as `guitar.tune(440)` keeps its golden glow.

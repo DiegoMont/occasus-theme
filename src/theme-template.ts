@@ -587,12 +587,40 @@ export function getTheme(colors: ThemeColors) {
       {
         name: 'Markdown quotations',
         scope: ['markup.quote'],
-        settings: {foreground: colors.beige, fontStyle: 'italic'}
+        settings: {foreground: colors.lightDark, fontStyle: 'italic'}
       },
       {
         name: 'Markdown links',
         scope: ['markup.underline.link'],
-        settings: {foreground: colors.pink, fontStyle: 'underline'}
+        settings: {foreground: colors.burgundy, fontStyle: 'underline'}
+      },
+      {
+        name: 'Markdown inline code and fence markers',
+        scope: [
+          'markup.inline.raw',
+          'markup.fenced_code.block.markdown punctuation.definition.markdown',
+        ],
+        settings: {foreground: colors.yellow, fontStyle: ''}
+      },
+      {
+        name: 'Markdown list markers',
+        scope: ['punctuation.definition.list.begin.markdown'],
+        settings: {foreground: colors.orange, fontStyle: ''}
+      },
+      {
+        name: 'Markdown strikethrough',
+        scope: ['markup.strikethrough'],
+        settings: {foreground: colors.lightDark, fontStyle: 'strikethrough'}
+      },
+      {
+        name: 'Diff additions',
+        scope: ['markup.inserted'],
+        settings: {foreground: colors.green, fontStyle: ''}
+      },
+      {
+        name: 'Diff changes',
+        scope: ['markup.changed'],
+        settings: {foreground: colors.orange, fontStyle: ''}
       },
     ],
     // semanticHighlighting: true,
