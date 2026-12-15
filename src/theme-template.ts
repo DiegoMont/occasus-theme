@@ -328,6 +328,12 @@ export function getTheme(colors: ThemeColors) {
     },
     tokenColors: [
       {
+        // The Python grammar leaves ordinary identifiers without a variable scope.
+        name: 'Python source text',
+        scope: ['source.python'],
+        settings: {foreground: colors.beige}
+      },
+      {
         name: 'Comments',
         scope: ['comment'],
         settings: {foreground: colors.lightDark, fontStyle: 'italic'}
@@ -339,7 +345,7 @@ export function getTheme(colors: ThemeColors) {
       },
       {
         name: 'Deprecated syntax',
-        scope: 'invalid.deprecated',
+        scope: ['invalid.deprecated'],
         settings: {foreground: colors.lightDark, fontStyle: 'strikethrough'}
       },
       {
@@ -349,12 +355,19 @@ export function getTheme(colors: ThemeColors) {
       },
       {
         name: 'Control flow',
-        scope: ['keyword.control'],
-        settings: {foreground: colors.burgundy, fontStyle: 'italic'}
+        scope: [
+          'keyword.control.flow',
+          'keyword.control.conditional',
+          'keyword.control.loop',
+          'keyword.control.trycatch',
+          'keyword.control.exception',
+          'keyword.control.switch',
+        ],
+        settings: {foreground: colors.darkPurple, fontStyle: 'italic'}
       },
       {
-        name: 'Operators',
-        scope: ['keyword.operator'],
+        name: 'Operators and member access',
+        scope: ['keyword.operator', 'punctuation.accessor', 'punctuation.separator.period.python'],
         settings: {foreground: colors.beige, fontStyle: ''}
       },
       {
@@ -363,7 +376,6 @@ export function getTheme(colors: ThemeColors) {
           'punctuation.section',
           'punctuation.separator',
           'punctuation.terminator',
-          'punctuation.accessor',
         ],
         settings: {foreground: colors.lightDark, fontStyle: ''}
       },
@@ -380,7 +392,7 @@ export function getTheme(colors: ThemeColors) {
       {
         name: 'Embedded expressions',
         scope: ['meta.embedded', 'meta.interpolation', 'meta.template.expression'],
-        settings: {foreground: colors.lightWhite, fontStyle: ''}
+        settings: {foreground: colors.beige, fontStyle: ''}
       },
       {
         name: 'Interpolation markers',
@@ -393,13 +405,13 @@ export function getTheme(colors: ThemeColors) {
       },
       {
         name: 'Numbers',
-        scope: ['constant.numeric', 'constant.language', 'constant.other', 'support.constant', 'variable.other.constant'],
+        scope: ['constant.numeric'],
         settings: {foreground: colors.orange, fontStyle: ''}
       },
       {
         name: 'Named constants',
-        scope: ['constant.other', 'support.constant', 'variable.other.constant'],
-        settings: {foreground: colors.yellow, fontStyle: ''}
+        scope: ['constant.other', 'support.constant'],
+        settings: {foreground: colors.orange, fontStyle: ''}
       },
       {
         name: 'Language constants',
@@ -407,24 +419,22 @@ export function getTheme(colors: ThemeColors) {
         settings: {foreground: colors.burgundy, fontStyle: ''}
       },
       {
-        name: 'Types and classes',
+        name: 'Types',
         scope: [
           'entity.name.type',
           'entity.name.class',
           'entity.other.inherited-class',
           'storage.type.primitive',
           'support.type',
-          'support.class'
+          'support.class',
         ],
-        settings: {foreground: colors.orange, fontStyle: ''}
+        settings: {foreground: colors.purple, fontStyle: ''}
       },
       {
-        name: 'Namespaces, interfaces, and type parameters',
+        name: 'Namespaces and type parameters',
         scope: [
           'entity.name.namespace',
           'entity.name.type.module',
-          'entity.name.type.interface',
-          'entity.name.type.enum',
           'entity.name.type.parameter',
           'entity.name.type.type-parameter',
           'meta.type.parameters entity.name.type',
@@ -433,24 +443,14 @@ export function getTheme(colors: ThemeColors) {
         settings: {foreground: colors.darkPurple, fontStyle: ''}
       },
       {
-        name: 'Functions and method fallbacks',
+        name: 'Functions and methods',
         scope: [
           'entity.name.function',
           'support.function',
           'variable.function',
           'meta.function-call.generic.python',
         ],
-        settings: {foreground: colors.pink, fontStyle: ''}
-      },
-      {
-        name: 'Methods',
-        scope: [
-          'entity.name.function.member',
-          'support.function.method',
-          'variable.function.method',
-          'meta.definition.method entity.name.function',
-        ],
-        settings: {foreground: colors.burgundy, fontStyle: ''}
+        settings: {foreground: colors.orange, fontStyle: ''}
       },
       {
         name: 'Decorators and annotations',
@@ -468,13 +468,9 @@ export function getTheme(colors: ThemeColors) {
         settings: {foreground: colors.burgundy, fontStyle: ''}
       },
       {
-        name: 'Variables',
-        scope: ['variable', 'variable.other.readwrite'],
-        settings: {foreground: colors.lightWhite, fontStyle: ''}
-      },
-      {
-        name: 'Parameters and properties',
+        name: 'Variables, parameters, and properties',
         scope: [
+          'variable',
           'support.variable.property',
           'variable.parameter',
           'variable.other.property',
@@ -506,7 +502,7 @@ export function getTheme(colors: ThemeColors) {
       {
         name: 'Markup tags',
         scope: ['entity.name.tag'],
-        settings: {foreground: colors.purple, fontStyle: ''}
+        settings: {foreground: colors.orange, fontStyle: ''}
       },
       {
         name: 'Tag delimiters',
@@ -516,7 +512,7 @@ export function getTheme(colors: ThemeColors) {
       {
         name: 'HTML attributes',
         scope: ['entity.other.attribute-name'],
-        settings: {foreground: colors.pink, fontStyle: ''}
+        settings: {foreground: colors.beige, fontStyle: ''}
       },
       {
         name: 'CSS properties',
@@ -525,7 +521,7 @@ export function getTheme(colors: ThemeColors) {
           'support.type.vendored.property-name',
           'variable.css',
         ],
-        settings: {foreground: colors.pink, fontStyle: ''}
+        settings: {foreground: colors.orange, fontStyle: ''}
       },
       {
         name: 'CSS selectors',
@@ -557,7 +553,7 @@ export function getTheme(colors: ThemeColors) {
           'support.constant.property-value',
           'support.constant.color',
         ],
-        settings: {foreground: colors.yellow, fontStyle: ''}
+        settings: {foreground: colors.beige, fontStyle: ''}
       },
       {
         name: 'CSS units',
@@ -626,27 +622,26 @@ export function getTheme(colors: ThemeColors) {
     semanticHighlighting: true,
     semanticTokenColors: {
       namespace: { foreground: colors.darkPurple, italic: false },
-      class: { foreground: colors.orange, italic: false },
-      enum: { foreground: colors.darkPurple, italic: false },
-      interface: { foreground: colors.darkPurple, italic: false },
-      struct: { foreground: colors.orange, italic: false },
+      class: { foreground: colors.purple, italic: false },
+      enum: { foreground: colors.purple, italic: false },
+      interface: { foreground: colors.purple, italic: false },
+      struct: { foreground: colors.purple, italic: false },
       typeParameter: { foreground: colors.darkPurple, italic: false },
-      type: { foreground: colors.orange, italic: false },
+      type: { foreground: colors.purple, italic: false },
       parameter: { foreground: colors.beige, italic: false },
-      variable: { foreground: colors.lightWhite, italic: false },
-      'variable.readonly': { foreground: colors.yellow, italic: false },
+      variable: { foreground: colors.beige, italic: false },
       property: { foreground: colors.beige, italic: false },
-      'property.readonly': { foreground: colors.yellow, italic: false },
       enumMember: { foreground: colors.burgundy, italic: false },
       decorator: { foreground: colors.burgundy, italic: false },
       event: { foreground: colors.burgundy, italic: false },
-      function: { foreground: colors.pink, italic: false },
-      method: { foreground: colors.burgundy, italic: false },
+      function: { foreground: colors.orange, italic: false },
+      method: { foreground: colors.orange, italic: false },
       macro: { foreground: colors.burgundy, italic: false },
       label: { foreground: colors.yellow, italic: false },
       comment: { foreground: colors.lightDark, italic: true },
       string: { foreground: colors.yellow, italic: false },
-      keyword: { foreground: colors.purple, italic: true },
+      // Keep the grammar's distinction between declarations and control flow.
+      keyword: { italic: true },
       number: { foreground: colors.orange, italic: false },
       regexp: { foreground: colors.orange, italic: false },
       operator: { foreground: colors.beige, italic: false },
