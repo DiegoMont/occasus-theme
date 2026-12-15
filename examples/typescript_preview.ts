@@ -23,10 +23,16 @@ class Amplifier {
   }
 }
 
+function testPedal<TPedal>(pedal: TPedal): TPedal {
+  return pedal;
+}
+
 const guitar: Guitar = {name: 'Rickenbacker', strings: 12, finish: 'sunburst'};
-const amplifier = new Amplifier();
+let amplifier = new Amplifier();
+const fuzzPedal = testPedal('fuzz');
 guitar.finish = 'violet';
 console.log(tune(guitar));
 console.log(amplifier.playGuitar(guitar));
+console.log(fuzzPedal);
 console.log(guitar.name);
 console.log(`Guitar rosette circumference: ${ROSETTE_CIRCUMFERENCE_CM} cm`);
