@@ -187,14 +187,10 @@ export function getTheme(colors: ThemeColors) {
       'editorHoverWidget.border': `${colors.lightDark}38`,
 
       // Peek view colors
-      'peekView.border': colors.purple,
+      'peekView.border': secondaryColor,
       'peekViewTitle.background': colors.background,
       'peekViewTitleLabel.foreground': colors.lightWhite,
       'peekViewTitleDescription.foreground': colors.lightDark,
-      'peekViewEditor.background': colors.background,
-      'peekViewResult.background': colors.background,
-      'peekViewResult.selectionBackground': colors.burgundy,
-      'peekViewResult.selectionForeground': colors.background,
 
       // Panel colors
       'panel.background': colors.background,
