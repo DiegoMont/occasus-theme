@@ -328,12 +328,6 @@ export function getTheme(colors: ThemeColors) {
     },
     tokenColors: [
       {
-        // The Python grammar leaves ordinary identifiers without a variable scope.
-        name: 'Python source text',
-        scope: ['source.python'],
-        settings: {foreground: colors.beige}
-      },
-      {
         name: 'Comments',
         scope: ['comment'],
         settings: {foreground: colors.lightDark, fontStyle: 'italic'}
@@ -590,12 +584,12 @@ export function getTheme(colors: ThemeColors) {
       {
         name: 'Markdown quotations',
         scope: ['markup.quote'],
-        settings: {foreground: colors.lightDark, fontStyle: 'italic'}
+        settings: {foreground: colors.orange, fontStyle: 'italic'}
       },
       {
         name: 'Markdown links',
         scope: ['markup.underline.link'],
-        settings: {foreground: colors.burgundy, fontStyle: 'underline'}
+        settings: {foreground: colors.pink, fontStyle: 'underline'}
       },
       {
         name: 'Markdown inline code and fence markers',
@@ -608,7 +602,7 @@ export function getTheme(colors: ThemeColors) {
       {
         name: 'Markdown list markers',
         scope: ['punctuation.definition.list.begin.markdown'],
-        settings: {foreground: colors.orange, fontStyle: ''}
+        settings: {foreground: colors.darkPurple, fontStyle: ''}
       },
       {
         name: 'Markdown strikethrough',

@@ -4,7 +4,7 @@
 
 ## The palette
 
-**Violet** keywords, *pink* functions, orange types, and golden strings meet a warm wood background.
+Violet keywords, **pink** functions, orange types, and golden strings meet a *warm* wood background.
 
 - Python and TypeScript
 - HTML and CSS
