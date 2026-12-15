@@ -387,7 +387,7 @@ export function getTheme(colors: ThemeColors) {
       {
         name: 'Escapes',
         scope: ['constant.character.escape'],
-        settings: {foreground: colors.pink, fontStyle: ''}
+        settings: {foreground: colors.burgundy, fontStyle: ''}
       },
       {
         name: 'Embedded expressions',
@@ -401,7 +401,7 @@ export function getTheme(colors: ThemeColors) {
           'punctuation.definition.interpolation',
           'punctuation.section.embedded',
         ],
-        settings: {foreground: colors.pink, fontStyle: ''}
+        settings: {foreground: colors.burgundy, fontStyle: ''}
       },
       {
         name: 'Numbers',
@@ -419,16 +419,19 @@ export function getTheme(colors: ThemeColors) {
         settings: {foreground: colors.burgundy, fontStyle: ''}
       },
       {
-        name: 'Types',
+        name: 'Primitive types',
+        scope: ['storage.type.primitive', 'support.type'],
+        settings: {foreground: colors.yellow, fontStyle: ''}
+      },
+      {
+        name: 'Types and classes',
         scope: [
           'entity.name.type',
           'entity.name.class',
           'entity.other.inherited-class',
-          'storage.type.primitive',
-          'support.type',
           'support.class',
         ],
-        settings: {foreground: colors.purple, fontStyle: ''}
+        settings: {foreground: colors.orange, fontStyle: ''}
       },
       {
         name: 'Namespaces and type parameters',
@@ -450,7 +453,7 @@ export function getTheme(colors: ThemeColors) {
           'variable.function',
           'meta.function-call.generic.python',
         ],
-        settings: {foreground: colors.orange, fontStyle: ''}
+        settings: {foreground: colors.pink, fontStyle: ''}
       },
       {
         name: 'Decorators and annotations',
@@ -465,12 +468,16 @@ export function getTheme(colors: ThemeColors) {
       {
         name: 'Enum members',
         scope: ['variable.other.enummember', 'constant.other.enum'],
-        settings: {foreground: colors.burgundy, fontStyle: ''}
+        settings: {foreground: colors.darkPurple, fontStyle: ''}
       },
       {
-        name: 'Variables, parameters, and properties',
+        name: 'Variables',
+        scope: ['variable', 'variable.other.readwrite'],
+        settings: {foreground: colors.beige, fontStyle: ''}
+      },
+      {
+        name: 'Parameters and properties',
         scope: [
-          'variable',
           'support.variable.property',
           'variable.parameter',
           'variable.other.property',
@@ -622,20 +629,22 @@ export function getTheme(colors: ThemeColors) {
     semanticHighlighting: true,
     semanticTokenColors: {
       namespace: { foreground: colors.darkPurple, italic: false },
-      class: { foreground: colors.purple, italic: false },
-      enum: { foreground: colors.purple, italic: false },
-      interface: { foreground: colors.purple, italic: false },
-      struct: { foreground: colors.purple, italic: false },
-      typeParameter: { foreground: colors.darkPurple, italic: false },
-      type: { foreground: colors.purple, italic: false },
+      class: { foreground: colors.orange, italic: false },
+      enum: { foreground: colors.orange, italic: false },
+      interface: { foreground: colors.orange, italic: false },
+      struct: { foreground: colors.orange, italic: false },
+      typeParameter: { foreground: colors.orange, italic: false },
+      type: { foreground: colors.yellow, italic: false },
       parameter: { foreground: colors.beige, italic: false },
       variable: { foreground: colors.beige, italic: false },
+      'variable.readonly': { foreground: colors.orange, italic: false },
       property: { foreground: colors.beige, italic: false },
-      enumMember: { foreground: colors.burgundy, italic: false },
+      'property.readonly': { foreground: colors.orange, italic: false },
+      enumMember: { foreground: colors.darkPurple, italic: false },
       decorator: { foreground: colors.burgundy, italic: false },
       event: { foreground: colors.burgundy, italic: false },
-      function: { foreground: colors.orange, italic: false },
-      method: { foreground: colors.orange, italic: false },
+      function: { foreground: colors.pink, italic: false },
+      method: { foreground: colors.pink, italic: false },
       macro: { foreground: colors.burgundy, italic: false },
       label: { foreground: colors.yellow, italic: false },
       comment: { foreground: colors.lightDark, italic: true },

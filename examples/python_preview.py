@@ -26,3 +26,5 @@ guitar = Guitar("Strat")
 print(guitar.tune())
 favorite_tone = AmpTone.OVERDRIVE
 print(f"{guitar.name} through {favorite_tone.value}")
+encore_track: str | None = None
+print(encore_track if encore_track is not None else "No encore track selected")
