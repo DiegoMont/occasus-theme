@@ -151,12 +151,12 @@ export function getTheme(colors: ThemeColors) {
       'editorCodeLens.foreground': colors.lightDark,
       'editorBracketMatch.background': `${colors.purple}19`,
       'editorBracketMatch.border': colors.purple,
-      'editorBracketHighlight.foreground1': colors.purple,
-      'editorBracketHighlight.foreground2': colors.pink,
-      'editorBracketHighlight.foreground3': colors.yellow,
+      'editorBracketHighlight.foreground1': colors.burgundy,
+      'editorBracketHighlight.foreground2': colors.purple,
+      'editorBracketHighlight.foreground3': colors.pink,
       'editorBracketHighlight.foreground4': colors.orange,
-      'editorBracketHighlight.foreground5': colors.beige,
-      'editorBracketHighlight.foreground6': colors.lightWhite,
+      'editorBracketHighlight.foreground5': colors.darkPurple,
+      'editorBracketHighlight.foreground6': colors.yellow,
       'editorError.foreground': errorColor,
       'editorWarning.foreground': warningColor,
       'editorInfo.foreground': infoColor,
@@ -187,10 +187,10 @@ export function getTheme(colors: ThemeColors) {
       'editorHoverWidget.border': `${colors.lightDark}38`,
 
       // Peek view colors
-      'peekView.border': colors.burgundy,
-      'peekViewTitle.background': colors.burgundy,
-      'peekViewTitleLabel.foreground': colors.background,
-      'peekViewTitleDescription.foreground': colors.background,
+      'peekView.border': colors.purple,
+      'peekViewTitle.background': colors.background,
+      'peekViewTitleLabel.foreground': colors.lightWhite,
+      'peekViewTitleDescription.foreground': colors.lightDark,
       'peekViewEditor.background': colors.background,
       'peekViewResult.background': colors.background,
       'peekViewResult.selectionBackground': colors.burgundy,
@@ -245,20 +245,20 @@ export function getTheme(colors: ThemeColors) {
       'terminalCursor.foreground': colors.yellow,
       'terminal.selectionBackground': `${colors.purple}38`,
       'terminal.ansiBlack': colors.backgroundMuted,
-      'terminal.ansiRed': colors.pink,
-      'terminal.ansiGreen': colors.orange,
+      'terminal.ansiRed': colors.burgundy,
+      'terminal.ansiGreen': colors.green,
       'terminal.ansiYellow': colors.yellow,
       'terminal.ansiBlue': colors.purple,
-      'terminal.ansiMagenta': colors.purple,
-      'terminal.ansiCyan': colors.pink,
-      'terminal.ansiWhite': colors.beige,
+      'terminal.ansiMagenta': colors.pink,
+      'terminal.ansiCyan': colors.darkPurple,
+      'terminal.ansiWhite': colors.lightWhite,
       'terminal.ansiBrightBlack': colors.lightDark,
-      'terminal.ansiBrightRed': colors.pink,
-      'terminal.ansiBrightGreen': colors.orange,
+      'terminal.ansiBrightRed': colors.burgundy,
+      'terminal.ansiBrightGreen': colors.green,
       'terminal.ansiBrightYellow': colors.yellow,
       'terminal.ansiBrightBlue': colors.purple,
       'terminal.ansiBrightMagenta': colors.pink,
-      'terminal.ansiBrightCyan': colors.pink,
+      'terminal.ansiBrightCyan': colors.darkPurple,
       'terminal.ansiBrightWhite': colors.lightWhite,
 
       // Debug colors
@@ -503,17 +503,17 @@ export function getTheme(colors: ThemeColors) {
       {
         name: 'Markup tags',
         scope: ['entity.name.tag'],
-        settings: {foreground: colors.orange, fontStyle: ''}
+        settings: {foreground: colors.purple, fontStyle: ''}
       },
       {
         name: 'Tag delimiters',
         scope: ['punctuation.definition.tag'],
-        settings: {foreground: colors.lightDark, fontStyle: ''}
+        settings: {foreground: colors.darkPurple, fontStyle: ''}
       },
       {
         name: 'HTML attributes',
         scope: ['entity.other.attribute-name'],
-        settings: {foreground: colors.beige, fontStyle: ''}
+        settings: {foreground: colors.orange, fontStyle: ''}
       },
       {
         name: 'CSS properties',
@@ -522,17 +522,17 @@ export function getTheme(colors: ThemeColors) {
           'support.type.vendored.property-name',
           'variable.css',
         ],
-        settings: {foreground: colors.orange, fontStyle: ''}
+        settings: {foreground: colors.purple, fontStyle: ''}
       },
       {
         name: 'CSS selectors',
         scope: ['entity.other.attribute-name.class.css', 'entity.name.tag.css'],
-        settings: {foreground: colors.purple, fontStyle: ''}
+        settings: {foreground: colors.orange, fontStyle: ''}
       },
       {
         name: 'CSS ID selectors',
         scope: ['entity.other.attribute-name.id.css'],
-        settings: {foreground: colors.burgundy, fontStyle: ''}
+        settings: {foreground: colors.yellow, fontStyle: ''}
       },
       {
         name: 'CSS pseudo selectors',
@@ -545,7 +545,7 @@ export function getTheme(colors: ThemeColors) {
       {
         name: 'CSS at-rules',
         scope: ['keyword.control.at-rule'],
-        settings: {foreground: colors.purple, fontStyle: 'italic'}
+        settings: {foreground: colors.burgundy, fontStyle: 'italic'}
       },
       {
         name: 'CSS values',
@@ -554,12 +554,12 @@ export function getTheme(colors: ThemeColors) {
           'support.constant.property-value',
           'support.constant.color',
         ],
-        settings: {foreground: colors.beige, fontStyle: ''}
+        settings: {foreground: colors.lightWhite, fontStyle: ''}
       },
       {
         name: 'CSS units',
         scope: ['keyword.other.unit'],
-        settings: {foreground: colors.orange, fontStyle: ''}
+        settings: {foreground: colors.burgundy, fontStyle: ''}
       },
       {
         name: 'Markdown headings',
