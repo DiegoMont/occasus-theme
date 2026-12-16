@@ -21,19 +21,19 @@ export const themes: ThemeColors[] = [
   }, {
     name: 'Occasus Theme Soft',
     fileName: 'occasus-color-theme-soft.json',
-    lightWhite: '#e8e8e3', // olive-200
-    lightDark: '#aba09c', // taupe-400
-    background: '#0c0a09', // taupe-950
-    backgroundSubtle: '#1d1816', // taupe-900
-    backgroundMuted: '#2b2422', // taupe-800
-    green: '#d9f99d', // lime-200
-    orange: '#fdba74', // orange-300
-    pink: '#f472b6', // pink-400
-    purple: '#c084fc', // purple-400
-    darkPurple: '#4a044e', // fuchsia-950
-    yellow: '#fde68a', // amber-200
-    beige: '#fed7aa', // orange-200
-    burgundy: '#f43f5e', // rose-500
+    lightWhite: '#F4E8DD',
+    lightDark: '#B9A89F',
+    background: '#272422',
+    backgroundSubtle: '#2C2826',
+    backgroundMuted: '#36302D',
+    green: '#ACD08E',
+    orange: '#FFAF6F',
+    pink: '#FF78B9',
+    purple: '#CA97FF',
+    darkPurple: '#B43BC6',
+    yellow: '#FFD975',
+    beige: '#E8C1A7',
+    burgundy: '#F24F56',
   },
 ];
 
