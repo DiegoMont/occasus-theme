@@ -410,15 +410,18 @@ export function getTheme(colors: ThemeColors) {
       },
       {
         name: 'Primitive types',
-        scope: ['storage.type.primitive', 'support.type'],
+        scope: ['entity.name.type', 'storage.type.primitive', 'support.type'],
         settings: {foreground: colors.yellow, fontStyle: ''}
       },
       {
-        name: 'Types and classes',
+        name: 'Classes',
         scope: [
-          'entity.name.type',
           'entity.name.class',
+          'entity.name.type.class',
+          'entity.name.type.interface',
+          'entity.name.type.enum',
           'entity.other.inherited-class',
+          'storage.type.struct',
           'support.class',
         ],
         settings: {foreground: colors.orange, fontStyle: ''}
@@ -439,6 +442,7 @@ export function getTheme(colors: ThemeColors) {
         name: 'Functions and methods',
         scope: [
           'entity.name.function',
+          'entity.name.function.member',
           'support.function',
           'variable.function',
           'meta.function-call.generic.python',
@@ -462,8 +466,13 @@ export function getTheme(colors: ThemeColors) {
       },
       {
         name: 'Variables',
-        scope: ['variable', 'variable.other.readwrite'],
+        scope: ['variable', 'variable.other.readwrite', 'entity.name.variable'],
         settings: {foreground: colors.beige, fontStyle: ''}
+      },
+      {
+        name: 'Constant variables',
+        scope: ['variable.other.constant', 'variable.other.constant.property'],
+        settings: {foreground: colors.orange, fontStyle: ''}
       },
       {
         name: 'Parameters and properties',
@@ -475,6 +484,11 @@ export function getTheme(colors: ThemeColors) {
           'meta.object-literal.key',
         ],
         settings: {foreground: colors.beige, fontStyle: ''}
+      },
+      {
+        name: 'Macros',
+        scope: ['entity.name.function.preprocessor'],
+        settings: {foreground: colors.burgundy, fontStyle: ''}
       },
       {
         name: 'self and this',
@@ -625,6 +639,7 @@ export function getTheme(colors: ThemeColors) {
       struct: { foreground: colors.orange, italic: false },
       typeParameter: { foreground: colors.orange, italic: false },
       type: { foreground: colors.yellow, italic: false },
+      'type.defaultLibrary': { foreground: colors.yellow, italic: false },
       parameter: { foreground: colors.beige, italic: false },
       variable: { foreground: colors.beige, italic: false },
       'variable.readonly': { foreground: colors.orange, italic: false },
