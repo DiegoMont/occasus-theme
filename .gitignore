@@ -2,4 +2,7 @@
 node_modules/
 dist/
 
+# Generated VS Code theme files
+/themes/*.json
+
 examples/.vscode/
