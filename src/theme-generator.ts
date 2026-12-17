@@ -1,4 +1,4 @@
-import {readFileSync, writeFileSync} from 'node:fs';
+import {mkdirSync, readFileSync, writeFileSync} from 'node:fs';
 import {resolve} from 'node:path';
 import type {ThemeColors} from './theme-colors';
 import {getTheme} from './theme-template';
@@ -11,10 +11,12 @@ interface ThemeRegistration {
 /** Warns about missing theme registrations and writes generated theme JSON files. */
 export function generateThemes(themes: readonly ThemeColors[]): void {
   const registeredThemes = readRegisteredThemes();
+  const outputDirectory = resolve(__dirname, '..', 'themes');
+  mkdirSync(outputDirectory, {recursive: true});
   for (const theme of themes) {
     warnIfThemeNotRegistered(theme, registeredThemes);
     const themeJson = getTheme(theme);
-    const outputPath = resolve(__dirname, '..', 'themes', theme.fileName);
+    const outputPath = resolve(outputDirectory, theme.fileName);
     const content = `${JSON.stringify(themeJson, null, 2)}\n`
     writeFileSync(outputPath, content, 'utf8');
   }
