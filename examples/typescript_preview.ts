@@ -2,6 +2,7 @@ interface Guitar {
   readonly name: string;
   strings: number;
   finish?: 'violet' | 'sunburst';
+  isTuned: boolean;
   strum: () => string;
 }
 
@@ -13,7 +14,7 @@ export function tune(guitar: Guitar, frequency = REFERENCE_PITCH): string {
   if (frequency <= 0) {
     throw new RangeError('Frequency must be positive');
   }
-
+  guitar.isTuned = true;
   return `${guitar.name}: ${guitar.strings} strings at ${frequency} Hz`;
 }
 
@@ -27,7 +28,7 @@ function testPedal<TPedal>(pedal: TPedal): TPedal {
   return pedal;
 }
 
-const guitar: Guitar = {name: 'Rickenbacker', strings: 12, finish: 'sunburst'};
+const guitar: Guitar = {name: 'Rickenbacker', strings: 12, finish: 'sunburst', isTuned: false};
 let amplifier = new Amplifier();
 const fuzzPedal = testPedal('fuzz');
 const encoreTrack: string | undefined = undefined;

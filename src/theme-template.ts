@@ -101,7 +101,7 @@ export function getTheme(colors: ThemeColors) {
       'list.focusOutline': colors.darkPurple,
       'list.errorForeground': errorColor,
       'list.warningForeground': warningColor,
-      'tree.indentGuidesStroke': `${colors.darkPurple}A0`,
+      'tree.indentGuidesStroke': `${colors.lightDark}A0`,
 
       // Activity Bar
       'activityBar.foreground': primaryColor,
@@ -151,12 +151,12 @@ export function getTheme(colors: ThemeColors) {
       'editorCodeLens.foreground': colors.lightDark,
       'editorBracketMatch.background': `${colors.purple}19`,
       'editorBracketMatch.border': colors.purple,
-      'editorBracketHighlight.foreground1': colors.burgundy,
-      'editorBracketHighlight.foreground2': colors.purple,
-      'editorBracketHighlight.foreground3': colors.pink,
+      'editorBracketHighlight.foreground1': colors.purple,
+      'editorBracketHighlight.foreground2': colors.pink,
+      'editorBracketHighlight.foreground3': colors.yellow,
       'editorBracketHighlight.foreground4': colors.orange,
-      'editorBracketHighlight.foreground5': colors.darkPurple,
-      'editorBracketHighlight.foreground6': colors.yellow,
+      'editorBracketHighlight.foreground5': colors.green,
+      'editorBracketHighlight.foreground6': colors.beige,
       'editorError.foreground': errorColor,
       'editorWarning.foreground': warningColor,
       'editorInfo.foreground': infoColor,
@@ -285,38 +285,38 @@ export function getTheme(colors: ThemeColors) {
 
       // Symbol Icons colors
       'symbolIcon.arrayForeground': colors.purple,
-      'symbolIcon.booleanForeground': colors.yellow,
-      'symbolIcon.classForeground': colors.orange,
+      'symbolIcon.booleanForeground': colors.orange,
+      'symbolIcon.classForeground': colors.yellow,
       'symbolIcon.colorForeground': colors.pink,
       'symbolIcon.constantForeground': colors.yellow,
       'symbolIcon.constructorForeground': colors.orange,
-      'symbolIcon.enumeratorForeground': colors.green,
+      'symbolIcon.enumeratorForeground': colors.yellow,
       'symbolIcon.enumeratorMemberForeground': colors.yellow,
       'symbolIcon.eventForeground': colors.pink,
       'symbolIcon.fieldForeground': colors.beige,
       'symbolIcon.fileForeground': colors.orange,
       'symbolIcon.folderForeground': colors.yellow,
       'symbolIcon.functionForeground': colors.pink,
-      'symbolIcon.interfaceForeground': colors.green,
+      'symbolIcon.interfaceForeground': colors.yellow,
       'symbolIcon.keyForeground': colors.purple,
       'symbolIcon.keywordForeground': colors.purple,
       'symbolIcon.methodForeground': colors.pink,
       'symbolIcon.moduleForeground': colors.orange,
-      'symbolIcon.namespaceForeground': colors.purple,
+      'symbolIcon.namespaceForeground': colors.yellow,
       'symbolIcon.nullForeground': colors.burgundy,
       'symbolIcon.numberForeground': colors.orange,
       'symbolIcon.objectForeground': colors.beige,
       'symbolIcon.operatorForeground': colors.yellow,
       'symbolIcon.packageForeground': colors.green,
-      'symbolIcon.propertyForeground': colors.purple,
+      'symbolIcon.propertyForeground': colors.lightWhite,
       'symbolIcon.referenceForeground': colors.pink,
       'symbolIcon.snippetForeground': colors.green,
-      'symbolIcon.stringForeground': colors.yellow,
-      'symbolIcon.structForeground': colors.green,
+      'symbolIcon.stringForeground': colors.beige,
+      'symbolIcon.structForeground': colors.yellow,
       'symbolIcon.textForeground': colors.beige,
       'symbolIcon.typeParameterForeground': colors.yellow,
       'symbolIcon.unitForeground': colors.orange,
-      'symbolIcon.variableForeground': colors.orange,
+      'symbolIcon.variableForeground': colors.lightWhite,
 
       // Debug Icons colors
       'debugIcon.breakpointForeground': colors.pink,
@@ -358,7 +358,7 @@ export function getTheme(colors: ThemeColors) {
       {
         name: 'Operators and member access',
         scope: ['keyword.operator', 'punctuation.accessor', 'punctuation.separator.period.python'],
-        settings: {foreground: colors.beige, fontStyle: ''}
+        settings: {foreground: colors.darkPurple, fontStyle: ''}
       },
       {
         name: 'Syntax delimiters',
@@ -372,7 +372,7 @@ export function getTheme(colors: ThemeColors) {
       {
         name: 'Strings',
         scope: ['string', 'punctuation.definition.string'],
-        settings: {foreground: colors.yellow, fontStyle: ''}
+        settings: {foreground: colors.beige, fontStyle: ''}
       },
       {
         name: 'Escapes',
@@ -396,6 +396,11 @@ export function getTheme(colors: ThemeColors) {
       {
         name: 'Numbers',
         scope: ['constant.numeric'],
+        settings: {foreground: colors.orange, fontStyle: ''}
+      },
+      {
+        name: 'Booleans',
+        scope: ['constant.language.boolean'],
         settings: {foreground: colors.orange, fontStyle: ''}
       },
       {
@@ -424,7 +429,7 @@ export function getTheme(colors: ThemeColors) {
           'storage.type.struct',
           'support.class',
         ],
-        settings: {foreground: colors.orange, fontStyle: ''}
+        settings: {foreground: colors.yellow, fontStyle: ''}
       },
       {
         name: 'Namespaces and type parameters',
@@ -436,7 +441,7 @@ export function getTheme(colors: ThemeColors) {
           'meta.type.parameters entity.name.type',
           'support.module',
         ],
-        settings: {foreground: colors.darkPurple, fontStyle: ''}
+        settings: {foreground: colors.yellow, fontStyle: ''}
       },
       {
         name: 'Functions and methods',
@@ -462,28 +467,32 @@ export function getTheme(colors: ThemeColors) {
       {
         name: 'Enum members',
         scope: ['variable.other.enummember', 'constant.other.enum'],
-        settings: {foreground: colors.darkPurple, fontStyle: ''}
+        settings: {foreground: colors.lightWhite, fontStyle: ''}
       },
       {
         name: 'Variables',
         scope: ['variable', 'variable.other.readwrite', 'entity.name.variable'],
-        settings: {foreground: colors.beige, fontStyle: ''}
+        settings: {foreground: colors.lightWhite, fontStyle: ''}
       },
       {
         name: 'Constant variables',
         scope: ['variable.other.constant', 'variable.other.constant.property'],
+        settings: {foreground: colors.beige, fontStyle: ''}
+      },
+      {
+        name: 'Parameters',
+        scope: ['variable.parameter'],
         settings: {foreground: colors.orange, fontStyle: ''}
       },
       {
-        name: 'Parameters and properties',
+        name: 'Properties',
         scope: [
           'support.variable.property',
-          'variable.parameter',
           'variable.other.property',
           'variable.object.property',
           'meta.object-literal.key',
         ],
-        settings: {foreground: colors.beige, fontStyle: ''}
+        settings: {foreground: colors.lightWhite, fontStyle: ''}
       },
       {
         name: 'Macros',
@@ -493,7 +502,7 @@ export function getTheme(colors: ThemeColors) {
       {
         name: 'self and this',
         scope: ['variable.language'],
-        settings: {foreground: colors.purple, fontStyle: 'italic'}
+        settings: {foreground: colors.orange, fontStyle: 'italic'}
       },
       {
         name: 'Regular expressions',
@@ -632,20 +641,18 @@ export function getTheme(colors: ThemeColors) {
     ],
     semanticHighlighting: true,
     semanticTokenColors: {
-      namespace: { foreground: colors.darkPurple, italic: false },
-      class: { foreground: colors.orange, italic: false },
-      enum: { foreground: colors.orange, italic: false },
-      interface: { foreground: colors.orange, italic: false },
-      struct: { foreground: colors.orange, italic: false },
-      typeParameter: { foreground: colors.orange, italic: false },
+      namespace: { foreground: colors.yellow, italic: false },
+      class: { foreground: colors.yellow, italic: false },
+      enum: { foreground: colors.yellow, italic: false },
+      interface: { foreground: colors.yellow, italic: false },
+      struct: { foreground: colors.yellow, italic: false },
+      typeParameter: { foreground: colors.yellow, italic: false },
       type: { foreground: colors.yellow, italic: false },
       'type.defaultLibrary': { foreground: colors.yellow, italic: false },
-      parameter: { foreground: colors.beige, italic: false },
-      variable: { foreground: colors.beige, italic: false },
-      'variable.readonly': { foreground: colors.orange, italic: false },
-      property: { foreground: colors.beige, italic: false },
-      'property.readonly': { foreground: colors.orange, italic: false },
-      enumMember: { foreground: colors.darkPurple, italic: false },
+      parameter: { foreground: colors.orange, italic: false },
+      variable: { foreground: colors.lightWhite, italic: false },
+      property: { foreground: colors.lightWhite, italic: false },
+      enumMember: { foreground: colors.lightWhite, italic: false },
       decorator: { foreground: colors.burgundy, italic: false },
       event: { foreground: colors.burgundy, italic: false },
       function: { foreground: colors.pink, italic: false },
@@ -653,12 +660,13 @@ export function getTheme(colors: ThemeColors) {
       macro: { foreground: colors.burgundy, italic: false },
       label: { foreground: colors.yellow, italic: false },
       comment: { foreground: colors.lightDark, italic: true },
-      string: { foreground: colors.yellow, italic: false },
+      string: { foreground: colors.beige, italic: false },
       // Keep the grammar's distinction between declarations and control flow.
       keyword: { italic: true },
       number: { foreground: colors.orange, italic: false },
+      boolean: { foreground: colors.orange, italic: false },
       regexp: { foreground: colors.orange, italic: false },
-      operator: { foreground: colors.beige, italic: false },
+      operator: { foreground: colors.purple, italic: false },
       modifier: { foreground: colors.purple, italic: true },
     },
   };

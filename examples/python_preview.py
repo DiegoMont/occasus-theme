@@ -13,7 +13,8 @@ class Guitar:
         # Let the bright colors sing against the sunset.
         if frequency <= 0:
             raise ValueError("Frequency must be positive")
-        return f"{self.name}: {self.strings} strings at {frequency:.1f} Hz"
+        tune_msg = f"{self.name}: {self.strings} strings at {frequency:.1f} Hz"
+        return tune_msg
 
 
 class AmpTone(Enum):
