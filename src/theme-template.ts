@@ -101,7 +101,7 @@ export function getTheme(colors: ThemeColors) {
       'list.focusOutline': colors.darkPurple,
       'list.errorForeground': errorColor,
       'list.warningForeground': warningColor,
-      'tree.indentGuidesStroke': `${colors.darkPurple}A0`,
+      'tree.indentGuidesStroke': `${colors.lightDark}A0`,
 
       // Activity Bar
       'activityBar.foreground': primaryColor,
@@ -151,12 +151,12 @@ export function getTheme(colors: ThemeColors) {
       'editorCodeLens.foreground': colors.lightDark,
       'editorBracketMatch.background': `${colors.purple}19`,
       'editorBracketMatch.border': colors.purple,
-      'editorBracketHighlight.foreground1': colors.burgundy,
-      'editorBracketHighlight.foreground2': colors.purple,
-      'editorBracketHighlight.foreground3': colors.pink,
+      'editorBracketHighlight.foreground1': colors.purple,
+      'editorBracketHighlight.foreground2': colors.pink,
+      'editorBracketHighlight.foreground3': colors.yellow,
       'editorBracketHighlight.foreground4': colors.orange,
-      'editorBracketHighlight.foreground5': colors.darkPurple,
-      'editorBracketHighlight.foreground6': colors.yellow,
+      'editorBracketHighlight.foreground5': colors.green,
+      'editorBracketHighlight.foreground6': colors.beige,
       'editorError.foreground': errorColor,
       'editorWarning.foreground': warningColor,
       'editorInfo.foreground': infoColor,
@@ -467,7 +467,7 @@ export function getTheme(colors: ThemeColors) {
       {
         name: 'Enum members',
         scope: ['variable.other.enummember', 'constant.other.enum'],
-        settings: {foreground: colors.darkPurple, fontStyle: ''}
+        settings: {foreground: colors.lightWhite, fontStyle: ''}
       },
       {
         name: 'Variables',
@@ -502,7 +502,7 @@ export function getTheme(colors: ThemeColors) {
       {
         name: 'self and this',
         scope: ['variable.language'],
-        settings: {foreground: colors.purple, fontStyle: 'italic'}
+        settings: {foreground: colors.orange, fontStyle: 'italic'}
       },
       {
         name: 'Regular expressions',
@@ -646,15 +646,13 @@ export function getTheme(colors: ThemeColors) {
       enum: { foreground: colors.yellow, italic: false },
       interface: { foreground: colors.yellow, italic: false },
       struct: { foreground: colors.yellow, italic: false },
-      typeParameter: { foreground: colors.orange, italic: false },
+      typeParameter: { foreground: colors.yellow, italic: false },
       type: { foreground: colors.yellow, italic: false },
       'type.defaultLibrary': { foreground: colors.yellow, italic: false },
       parameter: { foreground: colors.orange, italic: false },
       variable: { foreground: colors.lightWhite, italic: false },
-      'variable.readonly': { foreground: colors.beige, italic: false },
       property: { foreground: colors.lightWhite, italic: false },
-      'property.readonly': { foreground: colors.beige, italic: false },
-      enumMember: { foreground: colors.darkPurple, italic: false },
+      enumMember: { foreground: colors.lightWhite, italic: false },
       decorator: { foreground: colors.burgundy, italic: false },
       event: { foreground: colors.burgundy, italic: false },
       function: { foreground: colors.pink, italic: false },
@@ -666,8 +664,9 @@ export function getTheme(colors: ThemeColors) {
       // Keep the grammar's distinction between declarations and control flow.
       keyword: { italic: true },
       number: { foreground: colors.orange, italic: false },
+      boolean: { foreground: colors.orange, italic: false },
       regexp: { foreground: colors.orange, italic: false },
-      operator: { foreground: colors.darkPurple, italic: false },
+      operator: { foreground: colors.purple, italic: false },
       modifier: { foreground: colors.purple, italic: true },
     },
   };
