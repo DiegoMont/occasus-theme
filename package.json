@@ -3,6 +3,10 @@
   "publisher": "diegomont",
   "displayName": "Occasus Theme",
   "description": "A VS Code theme crafted to bring the warm, vibrant hues of the sunset to your editor, turning every line of code into a golden-hour experience.",
+  "galleryBanner": {
+    "color": "#1C1816",
+    "theme": "dark"
+  },
   "version": "0.0.2",
   "license": "MIT",
   "repository": {
