@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="256"
+   height="256"
+   viewBox="0 0 67.733332 67.733333"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="occasus-logo.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     inkscape:zoom="1"
+     inkscape:cx="396"
+     inkscape:cy="321.5"
+     inkscape:window-width="1850"
+     inkscape:window-height="1016"
+     inkscape:window-x="70"
+     inkscape:window-y="27"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <linearGradient
+       id="linearGradient2"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#b02fc2;stop-opacity:1;"
+         offset="0"
+         id="stop2" />
+      <stop
+         style="stop-color:#cc295d;stop-opacity:1;"
+         offset="0.32583511"
+         id="stop4" />
+      <stop
+         style="stop-color:#ffa459;stop-opacity:1;"
+         offset="0.62338048"
+         id="stop5" />
+      <stop
+         style="stop-color:#ffd14d;stop-opacity:1;"
+         offset="1"
+         id="stop6" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient2"
+       id="linearGradient3"
+       x1="33.866665"
+       y1="-8.4666653"
+       x2="33.866665"
+       y2="59.266663"
+       gradientUnits="userSpaceOnUse" />
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <rect
+       style="fill:#1c1816;stroke-width:0.339601;fill-opacity:1"
+       id="rect1"
+       width="67.73333"
+       height="67.73333"
+       x="0"
+       y="0" />
+    <rect
+       style="fill:url(#linearGradient3);fill-opacity:1;stroke-width:0.269386"
+       id="rect2"
+       width="67.73333"
+       height="50.799999"
+       x="0"
+       y="0" />
+    <circle
+       style="fill:#ffd14d;fill-opacity:1;stroke-width:0.264277"
+       id="path6"
+       cx="33.866665"
+       cy="43.047691"
+       r="16.933332" />
+    <rect
+       style="fill:#1c1816;fill-opacity:1;stroke-width:0.262935"
+       id="rect6"
+       width="67.73333"
+       height="16.933332"
+       x="0"
+       y="50.799999" />
+  </g>
+</svg>
