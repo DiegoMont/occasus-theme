@@ -78,7 +78,8 @@
        y1="-8.4666653"
        x2="33.866665"
        y2="59.266663"
-       gradientUnits="userSpaceOnUse" />
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="scale(1,0.88541667)" />
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient1"
@@ -87,7 +88,8 @@
        y1="93.133331"
        x2="33.866665"
        y2="25.400002"
-       gradientUnits="userSpaceOnUse" />
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1,0,0,1.3437501,0,-23.283345)" />
   </defs>
   <g
      inkscape:label="Layer 1"
@@ -101,24 +103,24 @@
        x="0"
        y="0" />
     <rect
-       style="fill:url(#linearGradient3);fill-opacity:1;stroke-width:0.269386"
+       style="fill:url(#linearGradient3);fill-opacity:1;stroke-width:0.253483"
        id="rect2"
        width="67.73333"
-       height="50.799999"
+       height="44.979168"
        x="0"
        y="0" />
     <circle
-       style="fill:#ffd14d;fill-opacity:1;stroke-width:0.309699"
+       style="fill:#ffd14d;fill-opacity:1;stroke-width:0.396413"
        id="path6"
        cx="33.866665"
-       cy="45.958107"
-       r="19.84375" />
+       cy="42.333332"
+       r="25.4" />
     <rect
-       style="fill:url(#linearGradient7);fill-opacity:1;stroke-width:0.262935"
+       style="fill:url(#linearGradient7);stroke-width:0.304795"
        id="rect6"
        width="67.73333"
-       height="16.933332"
-       x="0"
-       y="50.799999" />
+       height="22.754166"
+       x="-1.0652542e-08"
+       y="44.979168" />
   </g>
 </svg>
