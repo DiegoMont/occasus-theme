@@ -39,6 +39,18 @@
   <defs
      id="defs1">
     <linearGradient
+       id="linearGradient1"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#1c1816;stop-opacity:1;"
+         offset="0.39591685"
+         id="stop1" />
+      <stop
+         style="stop-color:#cc295d;stop-opacity:1;"
+         offset="0.79939646"
+         id="stop9" />
+    </linearGradient>
+    <linearGradient
        id="linearGradient2"
        inkscape:collect="always">
       <stop
@@ -67,6 +79,15 @@
        x2="33.866665"
        y2="59.266663"
        gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient1"
+       id="linearGradient7"
+       x1="33.866665"
+       y1="93.133331"
+       x2="33.866665"
+       y2="25.400002"
+       gradientUnits="userSpaceOnUse" />
   </defs>
   <g
      inkscape:label="Layer 1"
@@ -87,13 +108,13 @@
        x="0"
        y="0" />
     <circle
-       style="fill:#ffd14d;fill-opacity:1;stroke-width:0.264277"
+       style="fill:#ffd14d;fill-opacity:1;stroke-width:0.309699"
        id="path6"
        cx="33.866665"
-       cy="43.047691"
-       r="16.933332" />
+       cy="45.958107"
+       r="19.84375" />
     <rect
-       style="fill:#1c1816;fill-opacity:1;stroke-width:0.262935"
+       style="fill:url(#linearGradient7);fill-opacity:1;stroke-width:0.262935"
        id="rect6"
        width="67.73333"
        height="16.933332"
