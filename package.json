@@ -7,6 +7,7 @@
     "color": "#1C1816",
     "theme": "dark"
   },
+  "icon": "assets/occasus-logo.png",
   "version": "1.0.0",
   "license": "MIT",
   "repository": {

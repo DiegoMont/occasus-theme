@@ -4,6 +4,7 @@
 .gitignore
 _plans/**
 examples/**
+assets/*.svg
 src/**
 dist/**
 tsconfig.json
