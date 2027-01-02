@@ -6,3 +6,6 @@ dist/
 /themes/*.json
 
 examples/.vscode/
+
+# OS files
+.DS_Store
