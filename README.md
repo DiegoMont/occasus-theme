@@ -5,7 +5,21 @@ Bring golden hour to your editor with *Occasus Theme*, a vivid, warm palette ins
 
 ## Occasus Theme
 
+![Occasus Theme screenshot](assets/dark-theme-screenshots.jpg)
+
 ## Occasus Theme Soft
+
+![Occasus Theme Soft screenshot](assets/soft-theme-screenshots.jpg)
+
+## Contributing
+
+This is my first time creating a VS Code theme, so I’d love your ideas and feedback. If you spot something to improve or have a suggestion, feel free to [open an issue](https://github.com/DiegoMont/occasus-theme/issues) or [make a pull request](https://github.com/DiegoMont/occasus-theme).
+
+To edit the theme colors and token IDs:
+
+1. Change the color values for each theme variant or add a new variant in `src/main.ts`.
+2. Edit `src/theme-template.ts` to change which palette colors are assigned to VS Code workbench color IDs or syntax token scopes.
+3. Run `npm run generate:theme` to regenerate the theme JSON files in `themes/`.
 
 ## Helpful links for developing the theme
 - [Semantic Highlight Guide](https://code.visualstudio.com/api/language-extensions/semantic-highlight-guide)
