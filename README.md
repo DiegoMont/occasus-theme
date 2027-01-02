@@ -5,11 +5,15 @@ Bring golden hour to your editor with *Occasus Theme*, a vivid, warm palette ins
 
 ## Occasus Theme
 
-![Occasus Theme screenshot](assets/dark-theme-screenshots.jpg)
+![Occasus Theme screenshot](assets/python-dark.jpg)
+
+![Occasus Theme gallery](assets/dark-theme-gallery.jpg)
 
 ## Occasus Theme Soft
 
-![Occasus Theme Soft screenshot](assets/soft-theme-screenshots.jpg)
+![Occasus Theme Soft screenshot](assets/python-soft.jpg)
+
+![Occasus Theme Soft gallery](assets/soft-theme-gallery.jpg)
 
 ## Contributing
 
